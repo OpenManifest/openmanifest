@@ -22261,7 +22261,7 @@
           },
           {
             "name": "emergencyContact",
-            "description": "Who to call for the member (name and phone): the passenger list shows it",
+            "description": "Who to call for the member (name and phone): the guest list shows it",
             "args": [],
             "type": {
               "kind": "SCALAR",

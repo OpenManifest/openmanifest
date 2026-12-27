@@ -3078,7 +3078,7 @@ export type User = AnyResource & {
   /** Needed where a ticket or an activity has an age limit */
   dateOfBirth?: Maybe<Scalars['ISO8601Date']['output']>;
   email?: Maybe<Scalars['String']['output']>;
-  /** Who to call for the member (name and phone): the passenger list shows it */
+  /** Who to call for the member (name and phone): the guest list shows it */
   emergencyContact?: Maybe<Scalars['String']['output']>;
   equipment?: Maybe<Array<Equipment>>;
   guid: Scalars['ID']['output'];
