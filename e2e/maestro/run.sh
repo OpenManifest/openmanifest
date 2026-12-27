@@ -18,7 +18,21 @@ report() {
   grep -n -A 25 "FATAL EXCEPTION" "$out/logcat.txt" | head -60 || true
   echo "--- app log (ReactNativeJS, last 40) ---"
   grep "ReactNativeJS" "$out/logcat.txt" | tail -40 || true
+  echo "--- errors and warnings of the app and its runtime (last 60) ---"
+  grep -E "^[0-9-]+ [0-9:.]+ +[0-9]+ +[0-9]+ [EW] " "$out/logcat.txt" | grep -Ei "openmanifest|expo|ReactNative|hermes|okhttp|chromium|AndroidRuntime|System.err" | tail -60 || true
+  echo "--- focused window ---"
+  adb shell dumpsys window | grep -E "mCurrentFocus|mFocusedApp" | head -3 || true
+  echo "--- the API as the emulator reaches it ---"
+  curl -si -m 10 -H "Host: 10.0.2.2:5000" -H "content-type: application/json" -d '{"query":"{ __typename }"}' http://localhost:5000/graphql | head -8 || true
+  adb exec-out screencap -p > "$out/screen.png" || true
 }
+
+# A slow emulator makes system apps stop responding, and the "isn't responding" dialog covers the app: Maestro only sees the
+# window on top. Hide those dialogs, and let the launcher settle
+adb shell settings put global hide_error_dialogs 1 || true
+adb shell settings put global heads_up_notifications_enabled 0 || true
+adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS > /dev/null || true
+sleep 20
 
 adb install -r "$apk"
 adb shell pm list packages | grep -q com.dangertechnologies.openmanifest || { echo "the app is not installed"; exit 1; }
