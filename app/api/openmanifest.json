@@ -400,7 +400,7 @@
           },
           {
             "name": "credentials",
-            "description": "Authentication credentials. Null if after signUp resource is not active for\nauthentication (e.g. Email confirmation required).",
+            "description": "Authentication credentials. Null if after signUp resource is not active for authentication (e.g. Email confirmation required).",
             "args": [],
             "type": {
               "kind": "OBJECT",
@@ -5165,7 +5165,7 @@
           },
           {
             "name": "code",
-            "description": "The rule: capacity, membership, credits, double_manifest, activity,\ncertification, equipment, equipment_inspection, equipment_service, age,\nbody_mass, group, payload, escort",
+            "description": "The rule: capacity, membership, credits, double_manifest, activity, certification, equipment, equipment_inspection, equipment_service, age, body_mass, group, payload, escort",
             "args": [],
             "type": {
               "kind": "NON_NULL",
@@ -6753,7 +6753,7 @@
           },
           {
             "name": "credentials",
-            "description": "Authentication credentials. Null if after signUp resource is not active for\nauthentication (e.g. Email confirmation required).",
+            "description": "Authentication credentials. Null if after signUp resource is not active for authentication (e.g. Email confirmation required).",
             "args": [],
             "type": {
               "kind": "OBJECT",
@@ -7733,7 +7733,7 @@
         "fields": [
           {
             "name": "manifestLink",
-            "description": "How a booking reaches the manifest: CHECKIN (put on a load when the person\narrives) or LOAD (made for a load scheduled ahead)",
+            "description": "How a booking reaches the manifest: CHECKIN (put on a load when the person arrives) or LOAD (made for a load scheduled ahead)",
             "args": [],
             "type": {
               "kind": "NON_NULL",
@@ -17705,7 +17705,7 @@
           },
           {
             "name": "units",
-            "description": "The units shown: { altitude: \"ft\" | \"m\", depth, distance: \"km\" | \"nmi\" | \"mi\"\n| \"m\", mass: \"kg\" | \"lb\", speed: \"kn\" | \"kmh\" | \"mph\", temperature: \"c\" | \"f\" }",
+            "description": "The units shown: { altitude: \"ft\" | \"m\", depth, distance: \"km\" | \"nmi\" | \"mi\" | \"m\", mass: \"kg\" | \"lb\", speed: \"kn\" | \"kmh\" | \"mph\", temperature: \"c\" | \"f\" }",
             "type": {
               "kind": "SCALAR",
               "name": "JSON",
@@ -17740,7 +17740,7 @@
           },
           {
             "name": "credentials",
-            "description": "Authentication credentials. Null if after signUp resource is not active for\nauthentication (e.g. Email confirmation required).",
+            "description": "Authentication credentials. Null if after signUp resource is not active for authentication (e.g. Email confirmation required).",
             "args": [],
             "type": {
               "kind": "OBJECT",
@@ -22261,7 +22261,7 @@
           },
           {
             "name": "emergencyContact",
-            "description": "Who to call for the member (name and phone): the passenger list shows it",
+            "description": "Who to call for the member (name and phone): the guest list shows it",
             "args": [],
             "type": {
               "kind": "SCALAR",
@@ -23562,7 +23562,7 @@
           },
           {
             "name": "kind",
-            "description": "One of the operator's vehicle kinds (a helicopter or an aeroplane, a balloon\nor its chase vehicle); the main kind when left out",
+            "description": "One of the operator's vehicle kinds (a helicopter or an aeroplane, a balloon or its chase vehicle); the main kind when left out",
             "type": {
               "kind": "SCALAR",
               "name": "String",
