@@ -59,10 +59,7 @@ export type AnyResource = {
 export type ApplePayload = {
   __typename?: 'ApplePayload';
   authenticatable?: Maybe<User>;
-  /**
-   * Authentication credentials. Null if after signUp resource is not active for
-   * authentication (e.g. Email confirmation required).
-   */
+  /** Authentication credentials. Null if after signUp resource is not active for authentication (e.g. Email confirmation required). */
   credentials?: Maybe<Credential>;
   errors?: Maybe<Array<Scalars['String']['output']>>;
   fieldErrors?: Maybe<Array<FieldError>>;
@@ -689,11 +686,7 @@ export type EligibilityResult = {
   amountCents?: Maybe<Scalars['Int']['output']>;
   /** A failure the manifester may let through (they hold the permission and the operator allows it) */
   bypassed: Scalars['Boolean']['output'];
-  /**
-   * The rule: capacity, membership, credits, double_manifest, activity,
-   * certification, equipment, equipment_inspection, equipment_service, age,
-   * body_mass, group, payload, escort
-   */
+  /** The rule: capacity, membership, credits, double_manifest, activity, certification, equipment, equipment_inspection, equipment_service, age, body_mass, group, payload, escort */
   code: Scalars['String']['output'];
   expiresAt?: Maybe<Scalars['Int']['output']>;
   /** Why it fails */
@@ -885,10 +878,7 @@ export type ExtraInput = {
 export type FacebookPayload = {
   __typename?: 'FacebookPayload';
   authenticatable?: Maybe<User>;
-  /**
-   * Authentication credentials. Null if after signUp resource is not active for
-   * authentication (e.g. Email confirmation required).
-   */
+  /** Authentication credentials. Null if after signUp resource is not active for authentication (e.g. Email confirmation required). */
   credentials?: Maybe<Credential>;
   errors?: Maybe<Array<Scalars['String']['output']>>;
   fieldErrors?: Maybe<Array<FieldError>>;
@@ -1013,10 +1003,7 @@ export enum Industry {
 /** What an industry template says about bookings (the booking plan builds on it) */
 export type IndustryBooking = {
   __typename?: 'IndustryBooking';
-  /**
-   * How a booking reaches the manifest: CHECKIN (put on a load when the person
-   * arrives) or LOAD (made for a load scheduled ahead)
-   */
+  /** How a booking reaches the manifest: CHECKIN (put on a load when the person arrives) or LOAD (made for a load scheduled ahead) */
   manifestLink: ManifestLink;
 };
 
@@ -2481,10 +2468,7 @@ export type SettingsInput = {
   requireEquipmentInspection?: InputMaybe<Scalars['Boolean']['input']>;
   /** When this is enabled, users cannot manifest if their membership is out of date */
   requireMembership?: InputMaybe<Scalars['Boolean']['input']>;
-  /**
-   * The units shown: { altitude: "ft" | "m", depth, distance: "km" | "nmi" | "mi"
-   * | "m", mass: "kg" | "lb", speed: "kn" | "kmh" | "mph", temperature: "c" | "f" }
-   */
+  /** The units shown: { altitude: "ft" | "m", depth, distance: "km" | "nmi" | "mi" | "m", mass: "kg" | "lb", speed: "kn" | "kmh" | "mph", temperature: "c" | "f" } */
   units?: InputMaybe<Scalars['JSON']['input']>;
 };
 
@@ -2492,10 +2476,7 @@ export type SettingsInput = {
 export type SignUpPayload = {
   __typename?: 'SignUpPayload';
   authenticatable?: Maybe<User>;
-  /**
-   * Authentication credentials. Null if after signUp resource is not active for
-   * authentication (e.g. Email confirmation required).
-   */
+  /** Authentication credentials. Null if after signUp resource is not active for authentication (e.g. Email confirmation required). */
   credentials?: Maybe<Credential>;
   errors?: Maybe<Array<Scalars['String']['output']>>;
   fieldErrors?: Maybe<Array<FieldError>>;
@@ -3227,10 +3208,7 @@ export type Vehicle = AnyResource & {
 export type VehicleInput = {
   capacity?: InputMaybe<Scalars['Int']['input']>;
   hours?: InputMaybe<Scalars['Int']['input']>;
-  /**
-   * One of the operator's vehicle kinds (a helicopter or an aeroplane, a balloon
-   * or its chase vehicle); the main kind when left out
-   */
+  /** One of the operator's vehicle kinds (a helicopter or an aeroplane, a balloon or its chase vehicle); the main kind when left out */
   kind?: InputMaybe<Scalars['String']['input']>;
   maxPayloadKg?: InputMaybe<Scalars['Float']['input']>;
   minCapacity?: InputMaybe<Scalars['Int']['input']>;
